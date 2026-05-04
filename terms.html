@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service — Scout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #ffffff;
+      --bg-alt: #f5f5f5;
+      --ink: #0a0a0a;
+      --ink-secondary: #444444;
+      --ink-tertiary: #888888;
+      --border: #e0e0e0;
+      --border-strong: #222222;
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'DM Sans', system-ui, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-weight: 300;
+      line-height: 1.8;
+      font-size: 16px;
+    }
+
+    header {
+      background: var(--ink);
+      color: #fff;
+      padding: 64px 24px 56px;
+      text-align: center;
+    }
+
+    .app-badge {
+      display: inline-block;
+      font-weight: 500;
+      font-size: 10px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.45);
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      font-family: var(--font-display);
+      font-weight: 300;
+      font-style: italic;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      color: #fff;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      font-size: 12px;
+      color: rgba(255,255,255,0.4);
+      letter-spacing: 0.04em;
+    }
+
+    nav {
+      background: var(--bg-alt);
+      border-bottom: 1px solid var(--border);
+      padding: 0 24px;
+      overflow-x: auto;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      max-width: 800px;
+      margin: 0 auto;
+      white-space: nowrap;
+    }
+
+    nav ul li { padding-left: 0; }
+    nav ul li::before { display: none; }
+
+    nav a {
+      display: block;
+      padding: 14px 14px;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--ink-tertiary);
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+      transition: color 0.15s, border-color 0.15s;
+    }
+
+    nav a:hover { color: var(--ink); border-bottom-color: var(--ink); }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 24px 100px;
+    }
+
+    .summary {
+      margin: 56px 0 64px;
+      padding: 36px 40px;
+      border: 1px solid var(--border-strong);
+      position: relative;
+    }
+
+    .summary-label {
+      position: absolute;
+      top: -10px;
+      left: 32px;
+      background: var(--bg);
+      padding: 0 8px;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-tertiary);
+    }
+
+    .summary p { font-size: 15px; color: var(--ink-secondary); line-height: 1.75; }
+
+    section {
+      margin-bottom: 56px;
+      padding-bottom: 56px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type { border-bottom: none; }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .section-number {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-tertiary);
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-family: var(--font-display);
+      font-weight: 300;
+      font-size: 1.6rem;
+      color: var(--ink);
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    h3 {
+      font-weight: 500;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin: 28px 0 12px;
+    }
+
+    p {
+      color: var(--ink-secondary);
+      margin-bottom: 14px;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul { list-style: none; padding: 0; margin: 10px 0 16px; }
+
+    ul li {
+      position: relative;
+      padding-left: 20px;
+      color: var(--ink-secondary);
+      font-size: 15px;
+      margin-bottom: 10px;
+      line-height: 1.7;
+    }
+
+    ul li::before { content: '–'; position: absolute; left: 0; color: var(--ink-tertiary); }
+
+    .note {
+      background: var(--bg-alt);
+      border-left: 2px solid var(--ink);
+      padding: 16px 20px;
+      margin: 20px 0;
+      font-size: 14px;
+      color: var(--ink-secondary);
+      line-height: 1.7;
+    }
+
+    .warning {
+      background: #0a0a0a;
+      color: rgba(255,255,255,0.85);
+      padding: 20px 24px;
+      margin: 20px 0;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .contact-box {
+      border: 1px solid var(--border);
+      padding: 28px 32px;
+      margin-top: 20px;
+    }
+
+    a { color: var(--ink); font-weight: 500; }
+    a:hover { opacity: 0.6; }
+
+    footer {
+      background: var(--ink);
+      color: rgba(255,255,255,0.5);
+      text-align: center;
+      padding: 36px 24px;
+      font-size: 13px;
+    }
+
+    footer a { color: rgba(255,255,255,0.7); }
+
+    @media (max-width: 600px) {
+      header { padding: 48px 20px 40px; }
+      .container { padding: 0 20px 60px; }
+      .summary { padding: 28px 20px; }
+      .contact-box { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="app-badge">Scout &nbsp;·&nbsp; Task Management</div>
+  <h1>Terms of Service</h1>
+  <p class="meta">Effective date: May 3, 2025 &nbsp;&nbsp;·&nbsp;&nbsp; Last updated: May 3, 2025</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#agreement">Agreement</a></li>
+    <li><a href="#account">Your account</a></li>
+    <li><a href="#use">Acceptable use</a></li>
+    <li><a href="#content">Your content</a></li>
+    <li><a href="#service">The service</a></li>
+    <li><a href="#payments">Payments</a></li>
+    <li><a href="#termination">Termination</a></li>
+    <li><a href="#liability">Liability</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+
+  <div class="summary">
+    <span class="summary-label">Plain-language summary</span>
+    <p>By using Scout, you agree to these terms. You own your data. We run the service and reserve the right to suspend accounts that abuse it. Scout is provided as-is — we are a solo indie project and cannot guarantee uninterrupted uptime. We will always give reasonable notice before making significant changes.</p>
+  </div>
+
+  <!-- 01 -->
+  <section id="agreement">
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <h2>Agreement to these terms</h2>
+    </div>
+    <p>These Terms of Service ("Terms") govern your use of Scout, operated by Scout App, an independent developer based in Ecuador ("we," "us," or "our").</p>
+    <p>By downloading, installing, or using Scout, you confirm that you have read, understood, and agree to be bound by these Terms. If you do not agree, do not use the app.</p>
+    <p>You must be at least 13 years old to use Scout. If you are between 13 and 18 (or the age of majority in your jurisdiction), you confirm that you have your parent or guardian's permission to use the app.</p>
+    <p>Our <a href="./privacy.html">Privacy Policy</a> is incorporated into these Terms and applies to all use of Scout. By agreeing to these Terms, you also acknowledge and agree to our Privacy Policy.</p>
+  </section>
+
+  <!-- 02 -->
+  <section id="account">
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <h2>Your account</h2>
+    </div>
+
+    <h3>Creating an account</h3>
+    <p>To use Scout, you must create an account with a valid email address and a password. You agree to provide accurate information and to keep it up to date. Each account is for personal use by one individual — you may not share your account with others or create accounts on behalf of others without their knowledge.</p>
+
+    <h3>Account security</h3>
+    <p>You are responsible for maintaining the confidentiality of your password and for all activity that occurs under your account. Choose a strong, unique password. If you suspect unauthorized access to your account, notify us immediately at <a href="mailto:scoutmanagementapp@gmail.com">scoutmanagementapp@gmail.com</a>.</p>
+    <p>We will never ask for your password by email or any other channel outside of the app's login screen.</p>
+
+    <h3>Account deletion</h3>
+    <p>You may delete your account at any time from within the app's settings. Deleting your account permanently removes all associated data from our systems within 30 days. This action cannot be undone.</p>
+  </section>
+
+  <!-- 03 -->
+  <section id="use">
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <h2>Acceptable use</h2>
+    </div>
+    <p>Scout is a personal productivity tool. You agree to use it only for its intended purpose — organizing your tasks, goals, and routines — and in compliance with all applicable laws and regulations.</p>
+
+    <h3>You agree not to</h3>
+    <ul>
+      <li>Attempt to gain unauthorized access to Scout's systems, servers, or other users' accounts</li>
+      <li>Use automated tools, bots, or scripts to access the service in ways that exceed normal personal use</li>
+      <li>Reverse engineer, decompile, or disassemble any part of the app or its backend</li>
+      <li>Probe, scan, or test the vulnerability of our systems or networks</li>
+      <li>Transmit malware, viruses, or any code designed to disrupt or damage the service</li>
+      <li>Use Scout in any way that could harm, overload, or impair the service for other users</li>
+      <li>Attempt to access another user's account, tasks, or personal data</li>
+      <li>Use Scout for any unlawful purpose or in violation of any applicable local, national, or international law</li>
+    </ul>
+
+    <p>We reserve the right to suspend or terminate any account that violates these rules, with or without notice depending on the severity of the violation.</p>
+  </section>
+
+  <!-- 04 -->
+  <section id="content">
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <h2>Your content</h2>
+    </div>
+
+    <h3>You own your data</h3>
+    <p>All tasks, goals, routines, notes, and other content you create in Scout ("Your Content") belong to you. We do not claim any ownership over it. You grant us a limited, non-exclusive license to store, process, and display Your Content solely for the purpose of providing the service to you. We do not use Your Content for advertising or share it with third parties for commercial purposes.</p>
+
+    <h3>Your responsibility for content</h3>
+    <p>You are solely responsible for the content you enter into Scout. Because Scout is a personal task management app, you are unlikely to store content that affects others — but you agree not to store any content that violates applicable law or the rights of third parties.</p>
+
+    <h3>Backup and data loss</h3>
+    <p>We take reasonable steps to protect and back up your data. However, we are a solo indie project and cannot guarantee against data loss in all circumstances. We strongly recommend noting any critical information in additional places. We are not liable for data loss resulting from circumstances beyond our reasonable control.</p>
+
+    <h3>Data export and deletion</h3>
+    <p>You may request an export of Your Content at any time by contacting us. When you delete content or your account, it is removed from our active systems as described in the Privacy Policy.</p>
+  </section>
+
+  <!-- 05 -->
+  <section id="service">
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <h2>The service</h2>
+    </div>
+
+    <h3>What we provide</h3>
+    <p>Scout provides a mobile application for personal task and goal management. We will make reasonable efforts to keep the service available and reliable. However, we do not guarantee uninterrupted, error-free, or completely secure access to the service at all times.</p>
+
+    <h3>Changes to the service</h3>
+    <p>We may update, modify, add to, or remove features from Scout at any time. We will make reasonable efforts to notify you in advance of significant changes — particularly any changes that remove features you currently use or that affect the free tier of service.</p>
+
+    <h3>Service availability</h3>
+    <p>We may take Scout offline temporarily for maintenance, updates, or reasons beyond our control (such as server outages or third-party failures). We will attempt to notify users of planned downtime in advance but cannot always do so for unplanned incidents.</p>
+
+    <h3>Future paid features</h3>
+    <p>Scout currently operates as a free app. We plan to introduce a freemium model in the future, where certain features will require a paid subscription. Core functionality will remain available on the free tier. We will give clear advance notice before introducing any paid features, and no payment will ever be required without your explicit consent.</p>
+  </section>
+
+  <!-- 06 -->
+  <section id="payments">
+    <div class="section-header">
+      <span class="section-number">06</span>
+      <h2>Payments and subscriptions</h2>
+    </div>
+    <p>Scout does not currently offer paid features or process any payments. This section is included to establish the framework for when paid features are introduced.</p>
+
+    <h3>When paid features are introduced</h3>
+    <ul>
+      <li>All pricing will be clearly communicated before any purchase is required</li>
+      <li>Subscriptions will be billed through the Google Play Store (Android) and, in future, the Apple App Store (iOS), subject to their respective terms and refund policies</li>
+      <li>Subscription cancellations will take effect at the end of the current billing period. You will retain access to paid features until that date.</li>
+      <li>Refunds for subscription payments are handled by the relevant app store. Contact us if you believe you were charged in error.</li>
+    </ul>
+
+    <div class="note">
+      Until paid features are announced, you will never be charged for using Scout. Any future pricing changes will be communicated with reasonable advance notice.
+    </div>
+  </section>
+
+  <!-- 07 -->
+  <section id="termination">
+    <div class="section-header">
+      <span class="section-number">07</span>
+      <h2>Termination</h2>
+    </div>
+
+    <h3>Termination by you</h3>
+    <p>You may stop using Scout and delete your account at any time, for any reason, directly from within the app.</p>
+
+    <h3>Termination by us</h3>
+    <p>We reserve the right to suspend or terminate your account if:</p>
+    <ul>
+      <li>You violate these Terms, particularly the acceptable use provisions in Section 3</li>
+      <li>Your use of Scout causes harm to the service or other users</li>
+      <li>We are required to do so by law</li>
+    </ul>
+    <p>For serious violations (such as attempted security breaches), we may terminate access immediately without notice. For less severe issues, we will attempt to notify you and give you an opportunity to remedy the situation before taking action.</p>
+
+    <h3>Effect of termination</h3>
+    <p>Upon termination, your right to use Scout ceases immediately. We will delete your data in accordance with our Privacy Policy. Sections of these Terms that by their nature should survive termination — including ownership, liability limitations, and dispute resolution — will continue to apply.</p>
+  </section>
+
+  <!-- 08 -->
+  <section id="liability">
+    <div class="section-header">
+      <span class="section-number">08</span>
+      <h2>Disclaimers and limitation of liability</h2>
+    </div>
+
+    <h3>Disclaimer of warranties</h3>
+    <p>Scout is provided "as is" and "as available," without warranty of any kind. To the fullest extent permitted by applicable law, we disclaim all warranties, express or implied, including warranties of merchantability, fitness for a particular purpose, and non-infringement.</p>
+    <p>We do not warrant that Scout will be error-free, uninterrupted, or that any defects will be corrected. Scout is a personal productivity tool — do not rely on it as the sole record of time-sensitive obligations.</p>
+
+    <h3>Limitation of liability</h3>
+    <p>To the fullest extent permitted by applicable law, Scout App and its operator shall not be liable for any indirect, incidental, special, consequential, or punitive damages — including loss of data, loss of profits, or service interruptions — arising from your use of or inability to use Scout, even if we have been advised of the possibility of such damages.</p>
+    <p>In jurisdictions that do not allow the exclusion of certain warranties or limitation of liability, our liability is limited to the fullest extent permitted by law.</p>
+
+    <div class="warning">
+      <strong style="font-weight:500;">For users in the European Union:</strong> Nothing in these Terms removes your statutory rights as a consumer under EU law. If you are an EU consumer, you retain all rights granted to you under applicable consumer protection legislation, which cannot be waived by contract.
+    </div>
+
+    <h3>Indemnification</h3>
+    <p>You agree to defend and hold harmless Scout App and its operator from any claims, damages, or expenses (including reasonable legal fees) arising from your violation of these Terms or your misuse of Scout.</p>
+  </section>
+
+  <!-- 09 -->
+  <section id="governing">
+    <div class="section-header">
+      <span class="section-number">09</span>
+      <h2>Governing law and disputes</h2>
+    </div>
+    <p>These Terms are governed by the laws of Ecuador, without regard to its conflict of law principles. However, if you are a consumer residing in the European Union, the mandatory consumer protection laws of your country of residence will apply in addition to Ecuadorian law.</p>
+
+    <h3>Informal resolution first</h3>
+    <p>Before initiating any formal dispute, we ask that you contact us at <a href="mailto:scoutmanagementapp@gmail.com">scoutmanagementapp@gmail.com</a> and give us a reasonable opportunity to resolve the issue. Most concerns can be resolved quickly through direct communication.</p>
+
+    <h3>Formal disputes</h3>
+    <p>If informal resolution is not possible, disputes will be subject to the jurisdiction of the competent courts of Ecuador. If you are an EU consumer, you may also bring proceedings before the courts of your country of residence.</p>
+  </section>
+
+  <!-- 10 -->
+  <section id="general">
+    <div class="section-header">
+      <span class="section-number">10</span>
+      <h2>General provisions</h2>
+    </div>
+
+    <h3>Entire agreement</h3>
+    <p>These Terms, together with the Privacy Policy, constitute the entire agreement between you and Scout App regarding your use of Scout and supersede any prior agreements or understandings.</p>
+
+    <h3>Severability</h3>
+    <p>If any provision of these Terms is found to be unenforceable, that provision will be modified to the minimum extent necessary to make it enforceable, and the remaining provisions will continue in full force and effect.</p>
+
+    <h3>No waiver</h3>
+    <p>Our failure to enforce any right or provision of these Terms will not be considered a waiver of that right or provision.</p>
+
+    <h3>Changes to these terms</h3>
+    <p>We may update these Terms from time to time. When we make material changes, we will notify you by email or by an in-app notice at least 14 days before the changes take effect. Continued use of Scout after the effective date constitutes acceptance of the updated Terms. If you do not agree to the changes, you may delete your account before they take effect.</p>
+
+    <h3>Contact</h3>
+    <p>For questions about these Terms:</p>
+    <div class="contact-box">
+      <p><strong>Scout App</strong><br />
+      Independent Developer<br />
+      Ecuador<br />
+      <a href="mailto:scoutmanagementapp@gmail.com">scoutmanagementapp@gmail.com</a></p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2025 Scout &nbsp;·&nbsp; <a href="./terms.html">Terms of Service</a> &nbsp;·&nbsp; <a href="./privacy.html">Privacy Policy</a></p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Scout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #ffffff;
+      --bg-alt: #f5f5f5;
+      --ink: #0a0a0a;
+      --ink-secondary: #444444;
+      --ink-tertiary: #888888;
+      --border: #e0e0e0;
+      --border-strong: #222222;
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'DM Sans', system-ui, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-weight: 300;
+      line-height: 1.8;
+      font-size: 16px;
+    }
+
+    header {
+      background: var(--ink);
+      color: #fff;
+      padding: 64px 24px 56px;
+      text-align: center;
+    }
+
+    .app-badge {
+      display: inline-block;
+      font-weight: 500;
+      font-size: 10px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.45);
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      font-family: var(--font-display);
+      font-weight: 300;
+      font-style: italic;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      color: #fff;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      font-size: 12px;
+      color: rgba(255,255,255,0.4);
+      letter-spacing: 0.04em;
+    }
+
+    nav {
+      background: var(--bg-alt);
+      border-bottom: 1px solid var(--border);
+      padding: 0 24px;
+      overflow-x: auto;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      max-width: 800px;
+      margin: 0 auto;
+      white-space: nowrap;
+    }
+
+    nav ul li { padding-left: 0; }
+    nav ul li::before { display: none; }
+
+    nav a {
+      display: block;
+      padding: 14px 14px;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--ink-tertiary);
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+      transition: color 0.15s, border-color 0.15s;
+    }
+
+    nav a:hover { color: var(--ink); border-bottom-color: var(--ink); }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 24px 100px;
+    }
+
+    .summary {
+      margin: 56px 0 64px;
+      padding: 36px 40px;
+      border: 1px solid var(--border-strong);
+      position: relative;
+    }
+
+    .summary-label {
+      position: absolute;
+      top: -10px;
+      left: 32px;
+      background: var(--bg);
+      padding: 0 8px;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-tertiary);
+    }
+
+    .summary p { font-size: 15px; color: var(--ink-secondary); line-height: 1.75; }
+
+    section {
+      margin-bottom: 56px;
+      padding-bottom: 56px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type { border-bottom: none; }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .section-number {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-tertiary);
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-family: var(--font-display);
+      font-weight: 300;
+      font-size: 1.6rem;
+      color: var(--ink);
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    h3 {
+      font-weight: 500;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin: 28px 0 12px;
+    }
+
+    p {
+      color: var(--ink-secondary);
+      margin-bottom: 14px;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul { list-style: none; padding: 0; margin: 10px 0 16px; }
+
+    ul li {
+      position: relative;
+      padding-left: 20px;
+      color: var(--ink-secondary);
+      font-size: 15px;
+      margin-bottom: 10px;
+      line-height: 1.7;
+    }
+
+    ul li::before { content: '–'; position: absolute; left: 0; color: var(--ink-tertiary); }
+
+    .table-wrap { overflow-x: auto; margin: 16px 0; }
+
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+
+    th {
+      background: var(--ink);
+      color: #fff;
+      font-weight: 500;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 12px 16px;
+      text-align: left;
+    }
+
+    td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      color: var(--ink-secondary);
+      vertical-align: top;
+      line-height: 1.6;
+    }
+
+    tr:last-child td { border-bottom: none; }
+    tr:nth-child(even) td { background: var(--bg-alt); }
+
+    .note {
+      background: var(--bg-alt);
+      border-left: 2px solid var(--ink);
+      padding: 16px 20px;
+      margin: 20px 0;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .contact-box {
+      border: 1px solid var(--border);
+      padding: 28px 32px;
+      margin-top: 20px;
+    }
+
+    a { color: var(--ink); font-weight: 500; }
+    a:hover { opacity: 0.6; }
+
+    footer {
+      background: var(--ink);
+      color: rgba(255,255,255,0.5);
+      text-align: center;
+      padding: 36px 24px;
+      font-size: 13px;
+    }
+
+    footer a { color: rgba(255,255,255,0.7); }
+
+    @media (max-width: 600px) {
+      header { padding: 48px 20px 40px; }
+      .container { padding: 0 20px 60px; }
+      .summary { padding: 28px 20px; }
+      .contact-box { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="app-badge">Scout &nbsp;·&nbsp; Task Management</div>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective date: May 3, 2025 &nbsp;&nbsp;·&nbsp;&nbsp; Last updated: May 3, 2025</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#who">Who we are</a></li>
+    <li><a href="#collect">Data collected</a></li>
+    <li><a href="#use">How we use it</a></li>
+    <li><a href="#storage">Storage</a></li>
+    <li><a href="#third-party">Third parties</a></li>
+    <li><a href="#retention">Retention</a></li>
+    <li><a href="#rights">Your rights</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+
+  <div class="summary">
+    <span class="summary-label">Plain-language summary</span>
+    <p>Scout is a personal task management app. We collect account information, the content you create, and usage data to improve the experience. We do not sell your data, share it with advertisers, or use it beyond operating and improving Scout. Your tasks, goals, and routines belong to you.</p>
+  </div>
+
+  <!-- 01 -->
+  <section id="who">
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <h2>Who we are</h2>
+    </div>
+    <p>Scout ("the app," "we," "us," or "our") is operated by <strong>Scout App</strong>, an independent developer based in Ecuador.</p>
+    <p>This Privacy Policy applies to the Scout mobile application and any related services or websites we operate. By creating an account or using Scout, you agree to the collection and use of your information as described in this policy.</p>
+    <p>Questions? Reach us at <a href="mailto:scoutmanagementapp@gmail.com">scoutmanagementapp@gmail.com</a>.</p>
+  </section>
+
+  <!-- 02 -->
+  <section id="collect">
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <h2>Information we collect</h2>
+    </div>
+
+    <h3>Account information</h3>
+    <ul>
+      <li><strong>Email address</strong> — used to identify your account, send transactional emails, and allow account recovery</li>
+      <li><strong>Password</strong> — stored as an irreversible cryptographic hash; we never have access to your plain-text password</li>
+      <li>If we introduce third-party sign-in options (such as Sign in with Google) in the future, we will receive a name, email address, and account identifier from that provider. We will update this policy before enabling such features.</li>
+    </ul>
+
+    <h3>Content you create</h3>
+    <ul>
+      <li>Tasks, goals, subtasks, and routines you create and manage</li>
+      <li>Wake and sleep times, energy patterns, and scheduling preferences you configure</li>
+      <li>Location data attached to tasks — only when you explicitly choose to add a location to a specific task. We do not track your location in the background.</li>
+      <li>Categories, priorities, notes, and any other fields you fill in</li>
+    </ul>
+
+    <h3>Usage and analytics data</h3>
+    <p>To understand how the app is used and to make improvements, we may collect:</p>
+    <ul>
+      <li>Screens visited and features used</li>
+      <li>Actions taken (e.g. task created, routine set up, onboarding steps completed or skipped)</li>
+      <li>Session duration and frequency of use</li>
+      <li>Error events and crashes — to help us identify and fix bugs</li>
+      <li>Device type, operating system version, and app version</li>
+    </ul>
+    <p>This data is used exclusively for product improvement. It is not sold or shared with advertisers. Where possible, we aggregate and anonymize this data before analysis.</p>
+
+    <h3>Log and technical data</h3>
+    <p>Our servers automatically record certain technical information when you use Scout:</p>
+    <ul>
+      <li>IP address at the time of each request</li>
+      <li>Date and time of requests</li>
+      <li>API endpoints accessed and HTTP response codes</li>
+      <li>General geographic region derived from your IP address (country or city level)</li>
+    </ul>
+    <p>This data is used for security monitoring and debugging only. It is not linked to your personal profile for marketing purposes.</p>
+
+    <h3>Local device storage</h3>
+    <p>Scout stores a secure authentication token on your device after you log in. This token keeps you logged in between sessions without requiring your password each time. It does not contain your password or personal data. You can clear it at any time by logging out of the app.</p>
+
+    <h3>What we do NOT collect</h3>
+    <ul>
+      <li>Payment information — no purchases currently exist in the app</li>
+      <li>Advertising data — we do not serve ads or share data with advertising networks</li>
+      <li>Access to contacts, camera, microphone, or photo library — unless you explicitly grant permission for a specific feature</li>
+      <li>Background location — we do not track your location passively</li>
+    </ul>
+  </section>
+
+  <!-- 03 -->
+  <section id="use">
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <h2>How we use your information</h2>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Purpose</th>
+            <th>Data used</th>
+            <th>Legal basis (GDPR)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Create and manage your account</td>
+            <td>Email, password hash</td>
+            <td>Performance of contract</td>
+          </tr>
+          <tr>
+            <td>Sync your tasks, goals, and routines</td>
+            <td>All content you create</td>
+            <td>Performance of contract</td>
+          </tr>
+          <tr>
+            <td>Send transactional emails</td>
+            <td>Email address</td>
+            <td>Performance of contract</td>
+          </tr>
+          <tr>
+            <td>Improve the app based on usage patterns</td>
+            <td>Usage and analytics data</td>
+            <td>Legitimate interest</td>
+          </tr>
+          <tr>
+            <td>Monitor security and prevent abuse</td>
+            <td>Log data, IP address</td>
+            <td>Legitimate interest</td>
+          </tr>
+          <tr>
+            <td>Debug errors and crashes</td>
+            <td>Error events, device info</td>
+            <td>Legitimate interest</td>
+          </tr>
+          <tr>
+            <td>Respond to support requests</td>
+            <td>Any data you share with us</td>
+            <td>Legitimate interest</td>
+          </tr>
+          <tr>
+            <td>Comply with legal obligations</td>
+            <td>As required by applicable law</td>
+            <td>Legal obligation</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>We do not use your data for automated decision-making or profiling that produces legal or significant effects on you.</p>
+  </section>
+
+  <!-- 04 -->
+  <section id="storage">
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <h2>Data storage and security</h2>
+    </div>
+    <p>Your data is stored on secure servers. We implement technical and organizational security measures appropriate to the sensitivity of the information we hold, including encryption of data in transit (HTTPS/TLS) and secure storage of credentials.</p>
+    <p>No method of transmission over the internet is 100% secure. While we take reasonable steps to protect your information, we cannot guarantee absolute security. In the event of a data breach that affects your personal information, we will notify you as required by applicable law.</p>
+
+    <h3>International data transfers</h3>
+    <p>Scout is operated from Ecuador. If you access the app from outside Ecuador — including from the European Economic Area, United Kingdom, or United States — your data will be transferred to and processed in the country where our servers are located. By using Scout, you acknowledge that your information may be transferred internationally. We take steps to ensure your data receives an adequate level of protection regardless of where it is processed.</p>
+  </section>
+
+  <!-- 05 -->
+  <section id="third-party">
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <h2>Third-party services</h2>
+    </div>
+    <p>We use a limited number of third-party services to operate Scout. We only share data that is strictly necessary for each provider to perform its function.</p>
+
+    <h3>Current services</h3>
+    <ul>
+      <li>
+        <strong>Resend</strong> — transactional email delivery. Used solely to send account verification and password reset emails. Resend receives your email address for delivery purposes only. &nbsp;<a href="https://resend.com/privacy" target="_blank" rel="noopener">Privacy policy →</a>
+      </li>
+    </ul>
+
+    <h3>Services we may add in the future</h3>
+    <p>As Scout grows, we may integrate additional services. We will update this policy before adding any new service that involves your data. Potential future integrations include:</p>
+    <ul>
+      <li><strong>Google Sign-In</strong> — if added, Google would confirm your authentication and share your name, email, and a Google account identifier with us</li>
+      <li><strong>Google Maps or similar mapping services</strong> — if we enhance the location feature, the mapping provider may receive location data associated with your queries</li>
+      <li><strong>Analytics providers</strong> — we may use a privacy-focused analytics tool to collect the usage data described in Section 2. Any such provider will be listed here before use.</li>
+      <li><strong>Crash reporting services</strong> — such reports would include device type, OS version, app version, and app state at time of crash — not your personal content</li>
+    </ul>
+
+    <h3>No advertising or data selling</h3>
+    <p>We do not share your personal data with advertisers, data brokers, or any third party for commercial purposes. We do not sell your data.</p>
+
+    <h3>Legal disclosures</h3>
+    <p>We may disclose your information if required by law, regulation, or valid legal process (such as a court order), or if we believe in good faith that disclosure is necessary to protect the rights, property, or safety of Scout, our users, or the public.</p>
+
+    <h3>Links to third-party sites</h3>
+    <p>Scout may contain links to or integrate third-party websites and services. This Privacy Policy applies only to Scout. We are not responsible for the privacy practices of any third-party service and encourage you to review their policies independently.</p>
+  </section>
+
+  <!-- 06 -->
+  <section id="retention">
+    <div class="section-header">
+      <span class="section-number">06</span>
+      <h2>Data retention</h2>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Data type</th>
+            <th>Retention period</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Account information (email, password hash)</td>
+            <td>Until account is deleted, then removed within 30 days</td>
+          </tr>
+          <tr>
+            <td>Tasks, goals, routines, and app content</td>
+            <td>Until deleted by you or your account is deleted</td>
+          </tr>
+          <tr>
+            <td>Location data attached to tasks</td>
+            <td>Until the associated task is deleted or location is removed</td>
+          </tr>
+          <tr>
+            <td>Server and access logs</td>
+            <td>Up to 90 days for security and debugging purposes</td>
+          </tr>
+          <tr>
+            <td>Aggregated, anonymized analytics</td>
+            <td>May be retained indefinitely as it cannot identify you</td>
+          </tr>
+          <tr>
+            <td>Support correspondence</td>
+            <td>Up to 2 years after last interaction</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>When you delete your account, all personally identifiable information is permanently removed from our active systems within 30 days. Residual copies in backup systems may persist for up to 90 additional days before being overwritten.</p>
+  </section>
+
+  <!-- 07 -->
+  <section id="rights">
+    <div class="section-header">
+      <span class="section-number">07</span>
+      <h2>Your rights and choices</h2>
+    </div>
+
+    <h3>Rights available to all users</h3>
+    <ul>
+      <li><strong>Access</strong> — request a copy of the personal data we hold about you</li>
+      <li><strong>Correction</strong> — request that we correct inaccurate or incomplete information</li>
+      <li><strong>Deletion</strong> — delete your account and all associated data directly in the app, or by contacting us</li>
+      <li><strong>Portability</strong> — request an export of your data in a machine-readable format</li>
+      <li><strong>Opt out of analytics</strong> — if we introduce in-app analytics, we will provide a settings toggle to opt out</li>
+    </ul>
+
+    <h3>Additional rights for EEA and UK residents (GDPR / UK GDPR)</h3>
+    <ul>
+      <li><strong>Object to processing</strong> — you may object where we rely on legitimate interest as a legal basis</li>
+      <li><strong>Restrict processing</strong> — request that we limit how we use your data in certain circumstances</li>
+      <li><strong>Withdraw consent</strong> — where processing is based on consent, you may withdraw it at any time</li>
+      <li><strong>Lodge a complaint</strong> — you have the right to complain to your local data protection supervisory authority</li>
+    </ul>
+
+    <h3>California residents (CCPA)</h3>
+    <p>If you are a California resident, you have the right to know what personal information we collect, to request deletion of your data, and to opt out of the sale of your personal information. We do not sell personal information. To exercise your rights, contact us at the address below.</p>
+
+    <h3>Children's privacy</h3>
+    <p>Scout is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has created an account, please contact us and we will delete it promptly.</p>
+
+    <div class="note">
+      To exercise any of these rights, email <a href="mailto:scoutmanagementapp@gmail.com">scoutmanagementapp@gmail.com</a>. We will respond within 30 days. We may ask you to verify your identity before fulfilling certain requests.
+    </div>
+  </section>
+
+  <!-- 08 -->
+  <section id="changes">
+    <div class="section-header">
+      <span class="section-number">08</span>
+      <h2>Changes to this policy</h2>
+    </div>
+    <p>We may update this Privacy Policy from time to time. When we make material changes — such as collecting new categories of data, adding third-party services that receive your data, or changing the purposes for which we process your data — we will notify you by email or by an in-app notice before the changes take effect.</p>
+    <p>Minor corrections or clarifications that do not change how we handle data will be reflected by updating the "Last updated" date at the top of this page without a notification.</p>
+    <p>Continued use of Scout after changes take effect constitutes your acceptance of the updated policy.</p>
+  </section>
+
+  <!-- 09 -->
+  <section id="contact">
+    <div class="section-header">
+      <span class="section-number">09</span>
+      <h2>Contact us</h2>
+    </div>
+    <p>For questions, requests, or concerns about this Privacy Policy:</p>
+    <div class="contact-box">
+      <p><strong>Scout App</strong><br />
+      Independent Developer — Scout<br />
+      Ecuador<br />
+      <a href="mailto:scoutmanagementapp@gmail.com">scoutmanagementapp@gmail.com</a></p>
+    </div>
+    <p style="margin-top:20px; font-size:14px; color:var(--ink-tertiary);">We aim to respond to all privacy-related inquiries within 30 days.</p>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2025 Scout &nbsp;·&nbsp; <a href="./terms.html">Terms of Service</a> &nbsp;·&nbsp; <a href="./privacy.html">Privacy Policy</a></p>
+</footer>
+
+</body>
+</html>
